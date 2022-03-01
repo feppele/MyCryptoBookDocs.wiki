@@ -17,7 +17,7 @@ So the creator or more precisely the artist earns money every time the NFT will 
 
 
 
-But how are MCBNFT working generally?
+But how are MCBNFT actually working?
 
 When you create a real NFT, your NFT Image and the metadata, like name and description, are uploaded to the InterPlanetary File System (IPFS).
 You can reach the data with a certain URL. This link is unique and no one can change or delete it. So this certain URL represents the data for ever. You can be sure if you open this URL it will be the same data every time. In contrast to normal URLs, which direct you to local servers, they can change the image which is deposited behind the URL. This makes sure your NFT Image stays the same for ever.
