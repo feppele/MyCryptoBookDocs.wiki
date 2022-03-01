@@ -15,3 +15,13 @@ In both cases you don't have to pay fees to MyCryptoBook. We just take of 1-2% f
 When you sell your NFT the first time we charge 2% fees. When someone resells your NFT, you receive every time 1% of the price. And we also receive 1%.
 So the creator or more precisely the artist earns money every time the NFT will be sold.
 
+
+
+But how are MCBNFT working generally?
+
+When you create a real NFT, your NFT Image and the metadata, like name and description, are uploaded to the InterPlanetary File System (IPFS).
+You can reach the data with a certain URL. This link is unique and no one can change or delete it. So this certain URL represents the data for ever. You can be sure if you open this URL it will be the same data every time. In contrast to normal URLs, which direct you to local servers, they can change the image which is deposited behind the URL. This makes sure your NFT Image stays the same for ever.
+
+But what has this to do with blockchain? 
+
+When the image and metadata is uploaded, you create the NFT on the Blockhain. Therefore you connect the IPFS-URL for your image and metadata with a unique TokenID in a ERC721 Smart Contract. The Blockchain guarantees, that you own this NFT. Thats what a NFT actually is.
